@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Monefy</string>
+    <string name="title_transactions">Transactions</string>
+    <string name="title_analysis">Analysis</string>
+    <string name="title_budget">Budget</string>
+    <string name="title_settings">Settings</string>
+</resources>
